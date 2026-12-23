@@ -4,9 +4,9 @@
 class Xceval < Formula
   desc "Run and inspect Apple Evaluations workflows from the command-line"
   homepage "https://github.com/rudrankriyam/Evaluations-Framework-CLI"
-  url "https://github.com/rudrankriyam/Evaluations-Framework-CLI/releases/download/1.0.0/xceval_1.0.0_macOS_universal"
-  version "1.0.0"
-  sha256 "4bec3610b5ecff0b0b9a472aa1f336ffaa4018d46601c16b27900d434e998b99"
+  url "https://github.com/rudrankriyam/Evaluations-Framework-CLI/releases/download/1.1.0/xceval_1.1.0_macOS_universal"
+  version "1.1.0"
+  sha256 "4b9b7d79ea8c17d40415ee541b5b5d6228eea63a4ebdeb02310261d2a681ebe1"
   license "MIT"
 
   livecheck do
@@ -17,7 +17,7 @@ class Xceval < Formula
   depends_on :macos
 
   def install
-    bin.install "xceval_1.0.0_macOS_universal" => "xceval"
+    bin.install "xceval_1.1.0_macOS_universal" => "xceval"
   end
 
   test do
